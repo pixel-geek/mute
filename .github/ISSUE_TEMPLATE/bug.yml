@@ -1,0 +1,66 @@
+name: Bug report
+description: Something in mute is broken or not behaving the way it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. One problem per report, please.
+        Do not include passwords, addresses or anything personal. Screenshots of your TV are public here.
+  - type: input
+    id: device
+    attributes:
+      label: TV or box
+      placeholder: Google TV Streamer, Chromecast with Google TV, Sony Bravia, Nvidia Shield
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      description: On the TV, Settings, System, About
+      placeholder: "14"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: mute version
+      description: In mute, Settings, About mute
+      placeholder: 1.2.2 (build 86)
+    validations:
+      required: true
+  - type: textarea
+    id: doing
+    attributes:
+      label: What were you doing?
+      placeholder: Pressing Home while a show was playing
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often?
+      options:
+        - Every time
+        - Sometimes
+        - Only once
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: A photo of the TV helps a lot. Drag it in here.
